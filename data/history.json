@@ -16487,10 +16487,211 @@
           "destination": "GRU",
           "month": "2027-02",
           "cheapestDate": "2027-02-05",
+          "cheapest": 720
+        },
+        {
+          "origin": "AMS",
+          "destination": "GRU",
+          "month": "2027-03",
+          "cheapestDate": "2027-03-02",
+          "cheapest": 888
+        },
+        {
+          "origin": "AMS",
+          "destination": "GIG",
+          "month": "2027-02",
+          "cheapestDate": "2027-02-22",
+          "cheapest": 767
+        },
+        {
+          "origin": "AMS",
+          "destination": "GIG",
+          "month": "2027-03",
+          "cheapestDate": "2027-03-03",
+          "cheapest": 835
+        },
+        {
+          "origin": "BRU",
+          "destination": "GRU",
+          "month": "2027-02",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "BRU",
+          "destination": "GRU",
+          "month": "2027-03",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "BRU",
+          "destination": "GIG",
+          "month": "2027-02",
+          "cheapestDate": "2027-02-22",
+          "cheapest": 771
+        },
+        {
+          "origin": "BRU",
+          "destination": "GIG",
+          "month": "2027-03",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "DUS",
+          "destination": "GRU",
+          "month": "2027-02",
+          "cheapestDate": "2027-02-16",
+          "cheapest": 784
+        },
+        {
+          "origin": "DUS",
+          "destination": "GRU",
+          "month": "2027-03",
+          "cheapestDate": "2027-03-29",
+          "cheapest": 933
+        },
+        {
+          "origin": "DUS",
+          "destination": "GIG",
+          "month": "2027-02",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "DUS",
+          "destination": "GIG",
+          "month": "2027-03",
+          "cheapestDate": "2027-03-01",
+          "cheapest": 892
+        },
+        {
+          "origin": "EIN",
+          "destination": "GRU",
+          "month": "2027-02",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "EIN",
+          "destination": "GRU",
+          "month": "2027-03",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "EIN",
+          "destination": "GIG",
+          "month": "2027-02",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "EIN",
+          "destination": "GIG",
+          "month": "2027-03",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "AMS",
+          "destination": "NAT",
+          "month": "2027-02",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "AMS",
+          "destination": "NAT",
+          "month": "2027-03",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "BRU",
+          "destination": "NAT",
+          "month": "2027-02",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "BRU",
+          "destination": "NAT",
+          "month": "2027-03",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "DUS",
+          "destination": "NAT",
+          "month": "2027-02",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "DUS",
+          "destination": "NAT",
+          "month": "2027-03",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "EIN",
+          "destination": "NAT",
+          "month": "2027-02",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "EIN",
+          "destination": "NAT",
+          "month": "2027-03",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "LIS",
+          "destination": "NAT",
+          "month": "2027-02",
+          "cheapestDate": null,
+          "cheapest": null
+        },
+        {
+          "origin": "LIS",
+          "destination": "NAT",
+          "month": "2027-03",
+          "cheapestDate": "2027-03-14",
+          "cheapest": 979
+        },
+        {
+          "origin": "LIS",
+          "destination": "NAT",
+          "month": "2027-01",
+          "cheapestDate": "2027-01-19",
+          "cheapest": 896
+        },
+        {
+          "origin": "AMS",
+          "destination": "NAT",
+          "month": "2027-01",
+          "cheapestDate": null,
+          "cheapest": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "ts": "2026-12-09T21:15:42.166Z",
+      "ok": true,
+      "prices": [
+        {
+          "origin": "AMS",
+          "destination": "GRU",
+          "month": "2027-02",
+          "cheapestDate": "2027-02-05",
           "cheapest": 720,
           "calendar": {
-            "2027-02-01": 728,
-            "2027-02-02": 816,
             "2027-02-05": 720
           }
         },
@@ -16499,9 +16700,9 @@
           "destination": "GRU",
           "month": "2027-03",
           "cheapestDate": "2027-03-02",
-          "cheapest": 888,
+          "cheapest": 889,
           "calendar": {
-            "2027-03-02": 888
+            "2027-03-02": 889
           }
         },
         {
@@ -16509,12 +16710,11 @@
           "destination": "GIG",
           "month": "2027-02",
           "cheapestDate": "2027-02-22",
-          "cheapest": 767,
+          "cheapest": 889,
           "calendar": {
-            "2027-02-01": 919,
-            "2027-02-05": 1016,
+            "2027-02-05": 963,
             "2027-02-07": 932,
-            "2027-02-22": 767
+            "2027-02-22": 889
           }
         },
         {
@@ -16524,7 +16724,7 @@
           "cheapestDate": "2027-03-03",
           "cheapest": 835,
           "calendar": {
-            "2027-03-02": 954,
+            "2027-03-02": 955,
             "2027-03-03": 835,
             "2027-03-23": 849
           }
@@ -16550,11 +16750,11 @@
           "destination": "GIG",
           "month": "2027-02",
           "cheapestDate": "2027-02-22",
-          "cheapest": 771,
+          "cheapest": 809,
           "calendar": {
             "2027-02-15": 867,
-            "2027-02-22": 771,
-            "2027-02-24": 771
+            "2027-02-22": 809,
+            "2027-02-24": 830
           }
         },
         {
@@ -16597,11 +16797,9 @@
           "origin": "DUS",
           "destination": "GIG",
           "month": "2027-03",
-          "cheapestDate": "2027-03-01",
-          "cheapest": 892,
-          "calendar": {
-            "2027-03-01": 892
-          }
+          "cheapestDate": null,
+          "cheapest": null,
+          "calendar": {}
         },
         {
           "origin": "EIN",
