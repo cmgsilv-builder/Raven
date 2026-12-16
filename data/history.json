@@ -17900,7 +17900,7 @@
     },
     {
       "date": "2026-12-16",
-      "ts": "2026-12-16T02:27:09.893Z",
+      "ts": "2026-12-16T17:22:00.690Z",
       "ok": true,
       "prices": [
         {
@@ -17927,12 +17927,11 @@
           "origin": "AMS",
           "destination": "GIG",
           "month": "2027-02",
-          "cheapestDate": "2027-02-22",
-          "cheapest": 888,
+          "cheapestDate": "2027-02-09",
+          "cheapest": 896,
           "calendar": {
             "2027-02-01": 1071,
-            "2027-02-09": 896,
-            "2027-02-22": 888
+            "2027-02-09": 896
           }
         },
         {
@@ -17969,12 +17968,9 @@
           "origin": "BRU",
           "destination": "GIG",
           "month": "2027-02",
-          "cheapestDate": "2027-02-22",
-          "cheapest": 807,
-          "calendar": {
-            "2027-02-15": 865,
-            "2027-02-22": 807
-          }
+          "cheapestDate": null,
+          "cheapest": null,
+          "calendar": {}
         },
         {
           "origin": "BRU",
